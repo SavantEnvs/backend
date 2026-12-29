@@ -1,0 +1,9 @@
+project: savantenvs/backend
+target: fuzz_input_collector
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_input_collector/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_input_collector
+    libfuzzer: true
+    timeout: 10

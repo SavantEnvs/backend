@@ -1,0 +1,1 @@
+{"control_input":[{"name":"START","control":[{"kind":"CONTROL_SEQUENCE_START","int32_false_true":[0,1]}]},{"name":"READY","control":[{"kind":"CONTROL_SEQUENCE_READY","fp32_false_true":[0,1]}]},{"name":"CORRID","control":[{"kind":"CONTROL_SEQUENCE_CORRID","data_type":"TYPE_UINT64"}]},{"name":"END","control":[{"kind":"CONTROL_SEQUENCE_END","bool_false_true":[false,true]}]}]}

@@ -1,0 +1,9 @@
+project: savantenvs/backend
+target: fuzz_sequence_control
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sequence_control/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sequence_control
+    libfuzzer: true
+    timeout: 10
